@@ -168,5 +168,7 @@ window.acceptOrder=acceptOrder;window.picked=picked;window.driverDelivered=drive
 bootstrap();
 setInterval(()=>document.querySelectorAll('[data-timer]').forEach(el=>{const start=Number(el.dataset.timer);const sec=Math.max(0,Math.floor((Date.now()-start)/1000));const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec%3600/60)).padStart(2,'0'),s=String(sec%60).padStart(2,'0');el.textContent=`زمن الرحلة: ${h}:${m}:${s}`}),1000);
 </script>
+
+<footer style="padding:18px 12px;text-align:center;font-size:12px;color:#777"><a href="https://mis3pco.github.io/mus3b-co/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;font-weight:700">develop by Mus3p co</a></footer>
 </body>
 </html>
